@@ -39,7 +39,7 @@ jobs:
     - name: Deploy Content
       uses: peaceiris/actions-gh-pages@v4.1.0
       with:
-        personal_token: ${{ secrets.PERSONAL_TOKEN }}
+        deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
         external_repository: fbernutz/fbernutz.github.io
         publish_branch: master
         publish_dir: ./Output
