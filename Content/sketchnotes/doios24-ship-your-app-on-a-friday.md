@@ -23,7 +23,7 @@ title: Do iOS Conference 2024: Ship your app on a friday and enjoy your weekend
 1. Automate as much as possible
 - Code freeze on release branch
 - Build, archive, sign and upload with fastlane and Github Actions
-- Have a cmprehensive test suite + run them
+- Have a comprehensive test suite + run them
 
 2. Test your release pipeline to catch random upload issues
 3. Adopt a release strategy (do not release too often... with minor updates)
