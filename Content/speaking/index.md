@@ -5,9 +5,11 @@ I love to talk about things I’m passionate about, like accessibility, design s
 ## Workshops
 
 ### Sketchnoting
+
+- 09/2026: 90-minute workshop at [iOSDevUK][iosdevuk26] in Aberystwyth 🇬🇧
 - 10/2025: two 60-minute workshops at [SwiftLeeds][swiftleeds25] in Leeds 🇬🇧
 - 09/2025: 60-minute workshop at [SwiftIsland][swiftisland25] in Texel 🇳🇱
-- 11/2020: 30-minute remote edition at [NSSpain][nsspain20]
+- 11/2020: 30-minute _remote_ edition at [NSSpain][nsspain20]
 
 <figure style="max-width: 600px">
     <img src="../../images/speaking/sketchnoting-workshop.jpg" alt="A collage with impressions of the sketchnoting workshop at SwiftLeeds. Including Feli sitting in front of a monitor with a group of people participating and details of sketchnotes created during the workshop." />
@@ -49,3 +51,4 @@ I love to talk about things I’m passionate about, like accessibility, design s
 [doios24-recording]: https://www.youtube.com/watch?v=noGlIQy6PeQ
 [swiftisland25]: https://swiftisland.nl/shift
 [swiftleeds25]: https://swiftleeds.co.uk/
+[iosdevuk26]: https://www.iosdevuk.com/
