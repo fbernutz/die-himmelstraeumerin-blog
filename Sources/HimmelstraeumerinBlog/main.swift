@@ -17,6 +17,7 @@ try HimmelstraeumerinBlog().publish(
 		.installPlugin(.readingTime()),
 		.copyResources(),
 		.generateHTML(withTheme: .himmelstraeumerin, indentation: .tabs(2)),
+		.addSketchnoteImagesToRSSContent(),
 		.generateRSSFeed(including: [.posts, .sketchnotes]),
 		.generateSiteMap(indentedBy: .tabs(2))
 	]
